@@ -45,3 +45,10 @@ app.*.map.json
 
 
 .gitignore
+
+node_modules/
+dist/
+_site/
+__pycache__/
+xcuserdata/
+.env

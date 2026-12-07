@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/app-calculator",
+  "branch": "main",
+  "title": "Calculator App",
+  "description": "Cross-platform calculator app built with Flutter and Dart for Android, iOS, web and desktop.",
+  "accent": "#d9480f",
+  "app": null
+}
